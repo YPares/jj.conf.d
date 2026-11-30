@@ -25,6 +25,7 @@ prefix = { bold = false }
 working_copies = { fg = "default" }
 "conflict change_id" = { fg = "red" }
 summary = { fg = "bright black" }
+tags = { fg = "bright magenta" }
 
 [revset-aliases]
 # Nodes outside ::safe_heads will be shown in yellow in credits_roll{_node}:
