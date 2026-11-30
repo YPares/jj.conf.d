@@ -28,7 +28,7 @@ summary = { fg = "bright black" }
 
 [revset-aliases]
 # Nodes outside ::safe_heads will be shown in yellow in credits_roll{_node}:
-"safe_heads" = "remote_bookmarks()"
+"safe_heads" = "remote_bookmarks() | remote_tags()"
 # Arrows will be shown in credits_roll, pointing to left & right_pin:
 "left_pin" = "trunk()"
 "right_pin" = "heads(remote_bookmarks() & (trunk()-..@))"
