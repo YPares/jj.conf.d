@@ -55,12 +55,12 @@ tags = { fg = "bright magenta" }
 "spread_left_and_right(width, left, right)" = '''
   truncate_end(
     width,
-    pad_end(width + 1, left ++ " ", cdots(1)),
-    surround(cdots(2) ++ " ", "", right)
+    pad_end(width + 1, left ++ label("mark", " "), cdots(1)),
+    surround(cdots(2) ++ label("mark", " "), "", right)
   )
 '''
 "references" = '''
-  separate(cdots(1),
+  separate(label("mark", " "),
     coalesce(
       working_copies,
       if(current_working_copy,
