@@ -55,8 +55,8 @@ tags = { fg = "bright magenta" }
 "spread_left_and_right(width, left, right)" = '''
   truncate_end(
     width,
-    pad_end(width + 1, left, cdots(1)),
-    surround(cdots(2), "", right)
+    pad_end(width + 1, left ++ " ", cdots(1)),
+    surround(cdots(2) ++ " ", "", right)
   )
 '''
 "references" = '''
@@ -106,7 +106,7 @@ tags = { fg = "bright magenta" }
               compress_description(description),
               label("description", "(no description)")),
           ),
-          separate(cdots(1),
+          separate(" ",
             if(description.trim().lines().len() > 1,
               label("mark", "(+" ++ description.trim().lines().len() - 1 ++ ")")),
             truncate_end(width/8, references, label("bookmarks", "…")),
