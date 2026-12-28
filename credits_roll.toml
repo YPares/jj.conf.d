@@ -180,7 +180,7 @@ tags = { fg = "bright magenta" }
       if(empty, if(immutable, "◇", "○")),
       if(immutable, "◆"),
       "●"
-    ) ++ truncate_end(8, stringify(bookmarks).replace(" ","﹠"), "…")
+    ) ++ if(self.contained_in("bookmarks() | remote_bookmarks()"), change_id.shortest())
   )
 '''
 credits_roll_node = '''
